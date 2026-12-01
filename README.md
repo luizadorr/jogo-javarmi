@@ -131,3 +131,11 @@ Use esta opção se quiser rodar `JogoCliente` (Swing) ou sua própria instânci
 - **Regras:** Pedra > Tesoura > Papel > Pedra. Uma nova rodada começa quando os dois jogadores clicam em **Nova rodada**.
 - **Erro de conexão na Máquina 2:** verifique se os dois computadores estão na mesma rede, se o IP informado é o da Máquina 1 e se o firewall permite a porta `8080` (Opção A) ou `1099`/`1100` (Opção B).
 - **Partida cheia / timeout:** o servidor aceita apenas 2 jogadores por vez e desconecta automaticamente um jogador após 20 segundos sem atividade. Se precisar reiniciar, feche a aba do jogador anterior ou reinicie o `JogoServidor`.
+
+---
+### obs
+- Recompilar o Java antes de rodar (javac -d out src/jogo/*.java), já que aqui neste ambiente não há javac instalado para testar a compilação.
+- Firewall / rede: na Máquina 1, liberar a porta TCP 8080 (se a Máquina 2 acessar http://<IP-DA-MAQUINA-1>:8080 pelo navegador) — ou liberar 1099/1100 e passar o IP no 2º
+  argumento do JogoServidor caso rode a ApiHttp também na Máquina 2.
+- Limite de 2 jogadores: não deixar outro cliente Swing ou outra aba aberta ocupando as duas vagas (senão o servidor retorna "A partida já está cheia.", agora já em JSON
+  válido na tela).
