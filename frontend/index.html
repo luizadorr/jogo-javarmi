@@ -49,9 +49,17 @@
             </div>
         </section>
 
-        <p id="mensagem">Aguardando sua jogada...</p>
+        <p id="mensagem">Conectando ao servidor...</p>
 
-        <button id="novaRodada">Nova rodada</button>
+        <div id="conexaoBox" class="conexao-box" hidden>
+            <label for="apiInput">Endereço da API:</label>
+            <div class="conexao-controles">
+                <input id="apiInput" type="text" placeholder="http://localhost:8080">
+                <button id="conectarApi" type="button">Conectar</button>
+            </div>
+        </div>
+
+        <button id="novaRodada" disabled>Nova rodada</button>
 
     </main>
 

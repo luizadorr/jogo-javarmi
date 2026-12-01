@@ -66,10 +66,64 @@ h1 {
     margin-top: 10px;
 }
 
-.opcao:hover {
+.opcao:hover:not(:disabled) {
     background: #e3dcff;
     transform: translateY(-5px);
     border-color: #8065d9;
+}
+
+.opcao:disabled,
+#novaRodada:disabled {
+    opacity: 0.55;
+    cursor: not-allowed;
+    transform: none;
+}
+
+/* Painel de reconexão da API (exibido apenas em caso de erro de conexão) */
+.conexao-box {
+    background: #f6f3ff;
+    border: 1px solid #ddd4ff;
+    border-radius: 14px;
+    padding: 14px;
+    margin-bottom: 20px;
+    text-align: left;
+}
+
+.conexao-box label {
+    display: block;
+    font-size: 14px;
+    font-weight: bold;
+    color: #55458c;
+    margin-bottom: 8px;
+}
+
+.conexao-controles {
+    display: flex;
+    gap: 8px;
+}
+
+.conexao-controles input {
+    flex: 1;
+    padding: 10px 12px;
+    border: 1px solid #c9bbff;
+    border-radius: 10px;
+    font-size: 14px;
+    color: #29234a;
+}
+
+.conexao-controles button {
+    padding: 10px 18px;
+    border: none;
+    border-radius: 10px;
+    background: #674bb8;
+    color: #ffffff;
+    font-size: 14px;
+    font-weight: bold;
+    cursor: pointer;
+}
+
+.conexao-controles button:hover {
+    background: #4f3699;
 }
 
 /* Placar */
